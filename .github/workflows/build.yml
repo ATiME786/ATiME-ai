@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: 8.9
-      - run: unzip ATiME-AI.zip
+      - run: unzip -o '*.zip'
       - run: gradle assembleDebug
         working-directory: ATiME
       - uses: actions/upload-artifact@v6
